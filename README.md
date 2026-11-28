@@ -200,7 +200,7 @@ data/audit.log	Stores operation and permission records.
 
 1. Clone the Repository
 
-git clone https://github.com/YOUR_USERNAME/Advanced-MCP-Security-System.git
+git clone https://github.com/SamuelOlagbenro/Advanced-MCP-Security-System.git
 cd Advanced-MCP-Security-System
 
 2. Create a Virtual Environment
